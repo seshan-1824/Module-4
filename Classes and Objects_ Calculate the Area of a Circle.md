@@ -11,8 +11,8 @@ To write a Python program that calculates the **area of a circle** based on the 
 4. **Execute the program**: Create an object of the class and call the method with the radius value.
 
 ## 🧾 Program
-Name: Dineesh A  
-Reg no: 26015651
+Name: Seshan B  
+Reg no: 26011453
 
 ```python
 import math
