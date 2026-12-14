@@ -30,8 +30,8 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Name: Dineesh A  
-Reg no: 26015651
+Name: Seshan B  
+Reg no: 26011453
 
 ```python
 dictionary = {'cherry': 'red', 'apple': 'green', 'banana': 'yellow', 'blueberry': 'blue'}
